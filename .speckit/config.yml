@@ -1,0 +1,16 @@
+# SpecKit Configuration
+
+# Specs directory
+specs_path: specs
+
+# Constitution location
+constitution_path: .speckit/constitution.md
+
+# Template version
+template_version: v2
+
+# Auto-analyze on spec changes
+auto_analyze: true
+
+# Default presets
+preset: lean
